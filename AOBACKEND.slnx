@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Models/">
+    <Project Path="AOBACKEND.Entities/AOBACKEND.Entities.csproj" Id="645aae11-56f2-44c8-a236-cd2509d129bd" />
+  </Folder>
+  <Project Path="AOBACKEND/AOBACKEND.csproj" />
+</Solution>

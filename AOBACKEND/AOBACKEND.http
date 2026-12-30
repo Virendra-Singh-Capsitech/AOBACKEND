@@ -1,0 +1,6 @@
+@AOBACKEND_HostAddress = http://localhost:5159
+
+GET {{AOBACKEND_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
